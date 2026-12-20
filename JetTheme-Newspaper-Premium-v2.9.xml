@@ -1131,9 +1131,9 @@ width: 50%;
     <b:widget-settings>
       <b:widget-setting name='sorting'>NONE</b:widget-setting>
       <b:widget-setting name='text-1'>instagram</b:widget-setting>
-      <b:widget-setting name='link-1'>https://www.instagram.com/imamuddinwp</b:widget-setting>
+      <b:widget-setting name='link-1'>https://www.instagram.com/imamuddinpro</b:widget-setting>
       <b:widget-setting name='text-0'>facebook</b:widget-setting>
-      <b:widget-setting name='link-0'>https://www.facebook.com/imamuddinwpbd</b:widget-setting>
+      <b:widget-setting name='link-0'>https://www.facebook.com/imamuddinpros</b:widget-setting>
     </b:widget-settings>
     <b:includable id='main'>
       <b:include name='JetSearch'/>
@@ -1145,8 +1145,8 @@ width: 50%;
       <b:widget-setting name='text-9'>More</b:widget-setting>
       <b:widget-setting name='link-9'>https://www.sr7themes.eu.org</b:widget-setting>
       <b:widget-setting name='text-8'>Contact</b:widget-setting>
-      <b:widget-setting name='link-7'>https://imamuddinwpbd.blogspot.com/p/sitemap.html</b:widget-setting>
-      <b:widget-setting name='link-8'>https://imamuddinwpbd.blogspot.com/p/contact-us.html</b:widget-setting>
+      <b:widget-setting name='link-7'>https://imamuddinpro.blogspot.com/p/sitemap.html</b:widget-setting>
+      <b:widget-setting name='link-8'>https://imamuddinpro.blogspot.com/p/contact-us.html</b:widget-setting>
       <b:widget-setting name='link-5'>#</b:widget-setting>
       <b:widget-setting name='link-6'>#sub-end</b:widget-setting>
       <b:widget-setting name='link-3'>#sub-start</b:widget-setting>
@@ -1160,8 +1160,8 @@ width: 50%;
       <b:widget-setting name='text-7'>Sitemap</b:widget-setting>
       <b:widget-setting name='text-6'>Sub Menu 1</b:widget-setting>
       <b:widget-setting name='sorting'>NONE</b:widget-setting>
-      <b:widget-setting name='link-1'>https://imamuddinwpbd.blogspot.com/p/about-me-who-am-i.html</b:widget-setting>
-      <b:widget-setting name='link-2'>https://www.sr7themes.eu.org</b:widget-setting>
+      <b:widget-setting name='link-1'>https://imamuddinpro.blogspot.com/p/about-us.html</b:widget-setting>
+      <b:widget-setting name='link-2'>https://imamuddinpro.blogspot.com</b:widget-setting>
       <b:widget-setting name='link-0'>/</b:widget-setting>
     </b:widget-settings>
     <b:includable id='main'>
@@ -1698,9 +1698,9 @@ width: 50%;
       </b:widget>
       <b:widget id='LinkList13' locked='false' title='Learn More' type='LinkList' version='2' visible='true'>
         <b:widget-settings>
-          <b:widget-setting name='link-5'>https://imamuddinwpbd.blogspot/p/contact-us.html</b:widget-setting>
+          <b:widget-setting name='link-5'>https://imamuddinpro.blogspot/p/contact-us.html</b:widget-setting>
           <b:widget-setting name='link-3'>https://nextgendigitalhub.blogspot.com/p/privacy-policy.html</b:widget-setting>
-          <b:widget-setting name='link-4'>https://imamuddinwpbd.blogspot.com/p/sitemap.html</b:widget-setting>
+          <b:widget-setting name='link-4'>https://imamuddinpro.blogspot.com/p/sitemap.html</b:widget-setting>
           <b:widget-setting name='text-1'>Disclaimer</b:widget-setting>
           <b:widget-setting name='text-0'>Advertise</b:widget-setting>
           <b:widget-setting name='text-3'>Privacy Policy</b:widget-setting>
@@ -1709,7 +1709,7 @@ width: 50%;
           <b:widget-setting name='text-4'>Sitemap</b:widget-setting>
           <b:widget-setting name='shownum'>6</b:widget-setting>
           <b:widget-setting name='sorting'>NONE</b:widget-setting>
-          <b:widget-setting name='link-1'>https://imamuddinwpbd.blogspot.com/p/disclaimer.html</b:widget-setting>
+          <b:widget-setting name='link-1'>https://imamuddinpro.blogspot.com/p/disclaimer.html</b:widget-setting>
           <b:widget-setting name='link-2'>#</b:widget-setting>
           <b:widget-setting name='link-0'>#</b:widget-setting>
         </b:widget-settings>
@@ -1722,12 +1722,12 @@ width: 50%;
       <b:widget id='LinkList14' locked='false' title='Follow Us' type='LinkList' version='2' visible='true'>
         <b:widget-settings>
           <b:widget-setting name='text-8'>github</b:widget-setting>
-          <b:widget-setting name='link-7'>https://instagram.com/imamuddinwp</b:widget-setting>
-          <b:widget-setting name='link-8'>https://github.com/imamuddinwp/</b:widget-setting>
-          <b:widget-setting name='link-5'>https://www.facebook.com/imamuddinwpbd</b:widget-setting>
+          <b:widget-setting name='link-7'>https://instagram.com/imamuddinpro</b:widget-setting>
+          <b:widget-setting name='link-8'>https://github.com/imamuddinpro/</b:widget-setting>
+          <b:widget-setting name='link-5'>https://www.facebook.com/imamuddinpro</b:widget-setting>
           <b:widget-setting name='link-6'>https://twitter.com/imamuddinweb</b:widget-setting>
-          <b:widget-setting name='link-3'>https://www.pinterest.com/imamuddinwp</b:widget-setting>
-          <b:widget-setting name='link-4'>https://www.youtube.com/@imamuddinwp</b:widget-setting>
+          <b:widget-setting name='link-3'>https://www.pinterest.com/imamuddinpro</b:widget-setting>
+          <b:widget-setting name='link-4'>https://www.youtube.com/@imamuddinpro</b:widget-setting>
           <b:widget-setting name='text-1'>tumblr</b:widget-setting>
           <b:widget-setting name='text-0'>telegram</b:widget-setting>
           <b:widget-setting name='text-3'>pinterest</b:widget-setting>
@@ -1737,7 +1737,7 @@ width: 50%;
           <b:widget-setting name='text-7'>instagram</b:widget-setting>
           <b:widget-setting name='text-6'>twitter</b:widget-setting>
           <b:widget-setting name='sorting'>NONE</b:widget-setting>
-          <b:widget-setting name='link-1'>https://www.tumblr.com/imamuddinwp</b:widget-setting>
+          <b:widget-setting name='link-1'>https://www.tumblr.com/imamuddinpro</b:widget-setting>
           <b:widget-setting name='link-2'>https://www.linkedin.com/in/imamuddinwp</b:widget-setting>
           <b:widget-setting name='link-0'>https://t.me/imamuddinweb</b:widget-setting>
         </b:widget-settings>
@@ -2782,7 +2782,7 @@ function _0x5698(){var _0x1c2c4c=['2wEOCrq','|||||||||class||||||||||div|functio
   
 /*]]>*/</script>
 
-<div class='im-alert-card' id='document.getElementById(im746427)'><div class='im-alert-card-close' onclick='document.getElementById(&quot;document.getElementById(im746427)&quot;).style.display=&quot;none&quot;'><svg aria-hidden='true' class='iconsvg' viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'><path d='M278.6 256l68.2-68.2c6.2-6.2 6.2-16.4 0-22.6-6.2-6.2-16.4-6.2-22.6 0L256 233.4l-68.2-68.2c-6.2-6.2-16.4-6.2-22.6 0-3.1 3.1-4.7 7.2-4.7 11.3 0 4.1 1.6 8.2 4.7 11.3l68.2 68.2-68.2 68.2c-3.1 3.1-4.7 7.2-4.7 11.3 0 4.1 1.6 8.2 4.7 11.3 6.2 6.2 16.4 6.2 22.6 0l68.2-68.2 68.2 68.2c6.2 6.2 16.4 6.2 22.6 0 6.2-6.2 6.2-16.4 0-22.6L278.6 256z'/></svg></div><div class='text-component'><div class='text-layer'><svg aria-hidden='true' class='iconsvg' version='1' viewBox='0 0 2.16 2.16' xmlns='http://www.w3.org/2000/svg'><path d='M2.025 1.08a.945.945 0 0 1-.945.945.945.945 0 0 1-.945-.945.945.945 0 0 1 1.89 0' fill='#4CAF50'/><path d='m1.557.657-.612.612-.252-.252-.126.126.378.378.738-.738Z' fill='#ccff90'/></svg><span>How To Get It For Free?</span></div><p class='sub-text'>If you want to get this <strong>Premium Blogger Template</strong> for free, simply click on below links. All our resources are free for skill development, we don&#39;t sell anything. Thanks in advance for being with us.</p><div class='flex'><a class='btn--subtle' href='https://imamuddinwp.com/' target='_blank'>Get It Now!</a><a class='btn--primary' href='https://imamuddinwp.com/search' target='_blank'>Learn More...</a></div></div></div>  
+<div class='im-alert-card' id='document.getElementById(im746427)'><div class='im-alert-card-close' onclick='document.getElementById(&quot;document.getElementById(im746427)&quot;).style.display=&quot;none&quot;'><svg aria-hidden='true' class='iconsvg' viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'><path d='M278.6 256l68.2-68.2c6.2-6.2 6.2-16.4 0-22.6-6.2-6.2-16.4-6.2-22.6 0L256 233.4l-68.2-68.2c-6.2-6.2-16.4-6.2-22.6 0-3.1 3.1-4.7 7.2-4.7 11.3 0 4.1 1.6 8.2 4.7 11.3l68.2 68.2-68.2 68.2c-3.1 3.1-4.7 7.2-4.7 11.3 0 4.1 1.6 8.2 4.7 11.3 6.2 6.2 16.4 6.2 22.6 0l68.2-68.2 68.2 68.2c6.2 6.2 16.4 6.2 22.6 0 6.2-6.2 6.2-16.4 0-22.6L278.6 256z'/></svg></div><div class='text-component'><div class='text-layer'><svg aria-hidden='true' class='iconsvg' version='1' viewBox='0 0 2.16 2.16' xmlns='http://www.w3.org/2000/svg'><path d='M2.025 1.08a.945.945 0 0 1-.945.945.945.945 0 0 1-.945-.945.945.945 0 0 1 1.89 0' fill='#4CAF50'/><path d='m1.557.657-.612.612-.252-.252-.126.126.378.378.738-.738Z' fill='#ccff90'/></svg><span>How To Get It For Free?</span></div><p class='sub-text'>If you want to get this <strong>Premium Blogger Template</strong> for free, simply click on below links. All our resources are free for skill development, we don&#39;t sell anything. Thanks in advance for being with us.</p><div class='flex'><a class='btn--subtle' href='https://imamuddinpro.blogspot.com/' target='_blank'>Get It Now!</a><a class='btn--primary' href='https://imamuddinpro.blogspot.com/search' target='_blank'>Learn More...</a></div></div></div>  
 <script defer='defer' src='https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js'/>
 <script defer='defer' src='https://cdn.statically.io/gh/wiendhy/theboegis/7429d8c8/contactus.js' type='text/javascript'/>  
 <div id='arcontactus'/>
