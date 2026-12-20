@@ -4,4 +4,4 @@ Demo: <a href='https://jetthemenewspaperpremium.blogspot.com'>JetTheme Newspaper
 Premium blogger templates free download, 
 premium blogger templates for free, 
 download premium blogger templates for free, 
-imamuddinwp
+imamuddinpro
