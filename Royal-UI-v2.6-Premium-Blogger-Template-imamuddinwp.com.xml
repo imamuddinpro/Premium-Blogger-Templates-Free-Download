@@ -13,7 +13,7 @@
     Demo      : www.royal-ui.xyz
     Type      : Premium
     Designer  : TECHLY420
-    Website   : www.imamuddinwp.com
+    Website   : https://imamuddinpro.blogspot.com
     ============================================================================
     NOTE :
     This theme is premium (paid).
@@ -2117,7 +2117,7 @@ class TableOfContents { constructor({ from, to }) { this.fromElement = from; thi
                       <b:widget-setting name='content'><![CDATA[<div id='techly420samirvai'/></div>]]></b:widget-setting>
                     </b:widget-settings>
                     <b:includable id='main'>
-          <span><a href='https://imamuddinwp.com'/><data:content/></span>  
+          <span><a href='https://imamuddinpro.blogspot.com/search'/><data:content/></span>  
         </b:includable>
                   </b:widget>
                 </b:section>
