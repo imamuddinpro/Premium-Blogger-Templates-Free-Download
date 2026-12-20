@@ -11,7 +11,7 @@ Blogger Template Style
 Name		:	Magspot Premium Blogger Template
 Version		:	2.3.0 Latest
 Last Update	:	07 November 2024
-Shared By	:      	https://t.me/nextgendigital_hub
+Shared By	:   https://imamuddinpro.blogspot.com/search
 -----------------------------------------------*/
 
 /*-- Customize Options (Start) --
@@ -1454,7 +1454,7 @@ body#layout #magspot-about-section > h4:after{content:' - Site Logo, Description
 body#layout #footer-copyright > h4:after{content:' - Custom Credits'}
 body#layout #footer-menu > h4:after{content:' - Footer Links'}
 body#layout #cookie-consent-section > h4:after{content:' - Native Cookie Consent Plugin'}
-body#layout:after{content:'Shared by - imamuddinwp.com';display:none;font-family:Roboto,sans-serif;font-size:14px;color:rgba(0,0,0,0.54);line-height:1;text-align:center;visibility:visible;padding:20px 0 30px}
+body#layout:after{content:'Shared by - https://imamuddinpro.blogspot.com';display:none;font-family:Roboto,sans-serif;font-size:14px;color:rgba(0,0,0,0.54);line-height:1;text-align:center;visibility:visible;padding:20px 0 30px}
 body#layout #hidden-widgets{display:none!important}
 ]]></b:template-skin>
 </b:if>
@@ -2745,7 +2745,7 @@ body#layout #hidden-widgets{display:none!important}
       <b:section class='header-ads container row-x1' id='header-ads' maxwidgets='1' name='Header ADS' showaddelement='yes'>
         <b:widget id='HTML1' locked='false' title='Advertisement' type='HTML' visible='true'>
           <b:widget-settings>
-            <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://imamuddinwpbd.blogspot.com/"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
+            <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://imamuddinpro.blogspot.com/search"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
           </b:widget-settings>
           <b:includable id='main'>
       <b:include name='html-content'/>
@@ -2886,7 +2886,7 @@ body#layout #hidden-widgets{display:none!important}
           </b:widget>
           <b:widget id='HTML22' locked='false' title='{ads}' type='HTML' visible='true'>
             <b:widget-settings>
-              <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://www.imamuddinwp.com/"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
+              <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://imamuddinpro.blogspot.com/search"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
             </b:widget-settings>
             <b:includable id='main'>
       <b:include name='html-content'/>
@@ -3379,7 +3379,7 @@ body#layout #hidden-widgets{display:none!important}
           <b:section cond='data:view.isPost' id='magspot-main-before-ad' maxwidgets='1' name='Post ADS 1' showaddelement='yes'>
             <b:widget id='HTML2' locked='false' title='ads' type='HTML' visible='true'>
               <b:widget-settings>
-                <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://www.imamuddinwp.com/"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
+                <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://imamuddinpro.blogspot.com/search"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
               </b:widget-settings>
               <b:includable id='main'>
       <b:include name='html-content'/>
@@ -3389,7 +3389,7 @@ body#layout #hidden-widgets{display:none!important}
           <b:section cond='data:view.isPost' id='magspot-main-after-ad' maxwidgets='1' name='Post ADS 2' showaddelement='yes'>
             <b:widget id='HTML4' locked='false' title='ads' type='HTML' visible='true'>
               <b:widget-settings>
-                <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://www.imamuddinwp.com/"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
+                <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://imamuddinpro.blogspot.com/search"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
               </b:widget-settings>
               <b:includable id='main'>
       <b:include name='html-content'/>
@@ -3410,7 +3410,7 @@ body#layout #hidden-widgets{display:none!important}
         <b:section cond='data:view.isLayoutMode or (data:view.isPost and (data:widgets any w =&gt; w.sectionId == &quot;magspot-post-footer-ads&quot;))' id='magspot-post-footer-ads' maxwidgets='1' name='Post ADS 3' showaddelement='yes'>
           <b:widget id='HTML9' locked='false' title='ads' type='HTML' visible='true'>
             <b:widget-settings>
-              <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://www.imamuddinwp.com/"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
+              <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://imamuddinpro.blogspot.com/search"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
             </b:widget-settings>
             <b:includable id='main'>
       <b:include name='html-content'/>
@@ -3420,7 +3420,7 @@ body#layout #hidden-widgets{display:none!important}
         <b:section class='content-section' cond='data:view.isHomepage and (data:widgets any w =&gt; w.sectionId == &quot;content-section-2&quot;)' id='content-section-2' name='Content Section 2' showaddelement='yes'>
           <b:widget id='HTML18' locked='false' title='{ads}' type='HTML' visible='true'>
             <b:widget-settings>
-              <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://www.imamuddinwp.com/"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
+              <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://imamuddinpro.blogspot.com/search"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
             </b:widget-settings>
             <b:includable id='main'>
       <b:include name='html-content'/>
@@ -3557,7 +3557,7 @@ body#layout #hidden-widgets{display:none!important}
           </b:widget>
           <b:widget id='HTML17' locked='false' title='{ads}' type='HTML' visible='true'>
             <b:widget-settings>
-              <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://www.imamuddinwp.com/"><img src="https://1.bp.blogspot.com/-HSCy4Vxr7Y8/YTZv4J9hNUI/AAAAAAAAAcU/XDNJAG2np-kW5j-RrrVOaWdYeGoD9YDMQCLcBGAsYHQ/s0/ads-300.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
+              <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://imamuddinpro.blogspot.com/search"><img src="https://1.bp.blogspot.com/-HSCy4Vxr7Y8/YTZv4J9hNUI/AAAAAAAAAcU/XDNJAG2np-kW5j-RrrVOaWdYeGoD9YDMQCLcBGAsYHQ/s0/ads-300.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
             </b:widget-settings>
             <b:includable id='main'>
       <b:include name='html-content'/>
@@ -3664,7 +3664,7 @@ body#layout #hidden-widgets{display:none!important}
       <b:section class='footer-ads container row-x1' id='footer-ads' maxwidgets='1' name='Footer ADS' showaddelement='yes'>
         <b:widget id='HTML3' locked='false' title='ads' type='HTML' visible='true'>
           <b:widget-settings>
-            <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://www.imamuddinwpbd.blogspot.com/"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
+            <b:widget-setting name='content'><![CDATA[<a class="pbt-ad" href="https://www.imamuddinpro.blogspot.com/"><img src="https://1.bp.blogspot.com/-972Xp-wzqaQ/YTdlSm-Yd7I/AAAAAAAAAdE/lIGA_quGiJg02MqICVN2Ztx7mrdtIgyJACLcBGAsYHQ/s0/ads.png" alt="Magspot Blogger Template"/></a>]]></b:widget-setting>
           </b:widget-settings>
           <b:includable id='main'>
       <b:include name='html-content'/>
@@ -3888,7 +3888,7 @@ body#layout #hidden-widgets{display:none!important}
         <b:section class='footer-copyright' id='footer-copyright' maxwidgets='1' name='Footer Copyright' showaddelement='yes'>
           <b:widget id='Text50' locked='true' title='' type='Text' visible='true'>
             <b:widget-settings>
-              <b:widget-setting name='content'><![CDATA[Shared by - <a href="https://imamuddinwp.com" title="imamuddinwp.com"><b>imamuddinwp.com</b></a>]]></b:widget-setting>
+              <b:widget-setting name='content'><![CDATA[Shared by - <a href="https://imamuddinpro.blogspot.com/search" title="imamuddinpro.com"><b>imamuddinpro.com</b></a>]]></b:widget-setting>
             </b:widget-settings>
             <b:includable id='main'>
       <b:include name='text-content'/>
@@ -3898,12 +3898,12 @@ body#layout #hidden-widgets{display:none!important}
         <b:section class='footer-menu' id='footer-menu' maxwidgets='1' name='Footer Menu' showaddelement='yes'>
           <b:widget id='LinkList204' locked='true' title='Pages' type='LinkList' visible='true'>
             <b:widget-settings>
-              <b:widget-setting name='link-3'>https://imamuddinwp.com/</b:widget-setting>
+              <b:widget-setting name='link-3'>https://imamuddinpro.blogspot.com/search</b:widget-setting>
               <b:widget-setting name='sorting'>NONE</b:widget-setting>
               <b:widget-setting name='text-1'>About Us</b:widget-setting>
-              <b:widget-setting name='link-1'>https://imamuddinwp.com/</b:widget-setting>
+              <b:widget-setting name='link-1'>https://imamuddinpro.blogspot.com/search</b:widget-setting>
               <b:widget-setting name='text-0'>Home</b:widget-setting>
-              <b:widget-setting name='link-2'>https://imamuddinwp.com/</b:widget-setting>
+              <b:widget-setting name='link-2'>https://imamuddinpro.blogspot.com/search</b:widget-setting>
               <b:widget-setting name='text-3'>Contact Us</b:widget-setting>
               <b:widget-setting name='link-0'>/</b:widget-setting>
               <b:widget-setting name='text-2'>Privacy Policy</b:widget-setting>
