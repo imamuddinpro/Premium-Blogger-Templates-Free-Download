@@ -15,8 +15,8 @@
     Demo      : lantro-ui.shivatechnicworld.eu.org
     Type      : Premium
     Designer  : STW Team
-    Website   : https://imamuddinwp.com
-    Distributed By : https://imamuddinwp.com
+    Website   : https://imamuddinpro.blogspot.com
+    Distributed By : https://imamuddinpro.blogspot.com
 
 
     ============================================================================
@@ -1504,7 +1504,7 @@ error: &quot;<a class='jsLd error' expr:aria-label='data:messages.loadMorePosts'
                         
                             <!--[ Standar menu ]-->
                             <li>
-                              <a class='a' href='https://imamuddinwp.com/search' itemprop='url'>
+                              <a class='a' href='https://imamuddinpro.blogspot.com/search' itemprop='url'>
                                 <!--[ Icon ]-->
                                 <b:include name='download-alt-icon'/>
                             
@@ -1518,7 +1518,7 @@ error: &quot;<a class='jsLd error' expr:aria-label='data:messages.loadMorePosts'
                       </b:widget>
                       <b:widget id='PageList000' locked='true' title='Navigation Menu (Simple)' type='PageList' version='2' visible='false'>
                         <b:widget-settings>
-                          <b:widget-setting name='pageListJson'><![CDATA[{"link1":{"href":"#","position":2,"title":"Contact"},"link0":{"href":"#","position":1,"title":"About"},"link3":{"href":"#","position":4,"title":"Custom menu"},"link2":{"href":"#","position":3,"title":"Download this theme"},"home":{"href":"https://imamuddinwp.com","position":0,"title":"Home"}}]]></b:widget-setting>
+                          <b:widget-setting name='pageListJson'><![CDATA[{"link1":{"href":"#","position":2,"title":"Contact"},"link0":{"href":"#","position":1,"title":"About"},"link3":{"href":"#","position":4,"title":"Custom menu"},"link2":{"href":"#","position":3,"title":"Download this theme"},"home":{"href":"https://imamuddinpro.blogspot.com","position":0,"title":"Home"}}]]></b:widget-setting>
                           <b:widget-setting name='homeTitle'>Home</b:widget-setting>
                         </b:widget-settings>
                         <b:includable id='main'>
@@ -1899,10 +1899,10 @@ error: &quot;<a class='jsLd error' expr:aria-label='data:messages.loadMorePosts'
 <div class='ntfA'> 
   <span>
 
-Welcome to Lantro UI! <a href='https://imamuddinwp.com'>Test link</a> 
+Welcome to Lantro UI! <a href='https://imamuddinpro.blogspot.com/search'>Test link</a> 
 
   </span> 
-  <a style='color:#fff'  href='https://imamuddinwp.com'>Buy now!</a>
+  <a style='color:#fff'  href='https://imamuddinpro.blogspot.com/search'>Buy now!</a>
 </div>]]></b:widget-setting>
             </b:widget-settings>
             <b:includable id='main'>
@@ -4017,7 +4017,7 @@ class TableOfContents { constructor({ from, to }) { this.fromElement = from; thi
              
 <style>.removelink{text-indent:-99999px;}</style> 
 <div class='removelink'> 
- <p style='text-align:left;'>Copyright <i aria-hidden='true' class='fa fa-copyright' style='color: red;'/> 2020 <a href='https://www.imamuddinwp.com' rel='dofollow' style='color:#26c6da;' target='_blank'>Fixing Geek FAQ</a> All Right Reseved</p>
+ <p style='text-align:left;'>Copyright <i aria-hidden='true' class='fa fa-copyright' style='color: red;'/> 2020 <a href='https://imamuddinpro.blogspot.com/search' rel='dofollow' style='color:#26c6da;' target='_blank'>Fixing Geek FAQ</a> All Right Reseved</p>
 
 </div>
               <!--[ Back top button ]-->
